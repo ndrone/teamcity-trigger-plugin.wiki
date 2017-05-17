@@ -14,8 +14,7 @@ A repository administrator is required to create, change, or delete any settings
 When the connection is successful you well get a message below the Connection Information
 header, and the next section below will be come visible.
 
-5. Select the drop down for the build configurations. When this is clicked, the plugin
-sends a request to TeamCity to retrieve all build configurations.
+5. Select the drop down for the build configurations.
 
 [[images/buildSelection.png]]
 
